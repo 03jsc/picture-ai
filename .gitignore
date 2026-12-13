@@ -1,0 +1,38 @@
+# Local runtime and development
+/.venv*/
+/venv/
+/__pycache__/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+/.release-check/
+/.idea/
+/.vscode/
+*.log
+.env
+.env.*
+
+# Models and optional upstream source are installed locally
+/models/
+/codeformer/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# Private samples, exploratory runs, and previous versions
+/backups/
+/skills/
+/superres_examples/
+/watermark_examples/
+/watermark_debug/
+/probe_*.py
+/verify_*.py
+/verify_*.cjs
+/picture-ai-output*
+/private_samples/
+
+Thumbs.db
+.DS_Store

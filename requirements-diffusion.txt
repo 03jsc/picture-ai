@@ -1,0 +1,7 @@
+-r requirements.txt
+# Optional; install device-specific PyTorch first.
+torch>=2.5.1
+diffusers>=0.29
+transformers>=4.41
+accelerate>=0.30
+safetensors
